@@ -1,0 +1,23 @@
+:root{--teal:#1F5C5B;--cream:#F3E9D2;--paper:#FBF6EA;--ink:#1E2326;--ox:#7A2E3A;--gold:#C9A45C;--muted:#5d625f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3{font-family:"New York","Iowan Old Style",Georgia,serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+a{color:var(--ox)}
+header{background:var(--teal);color:var(--cream);padding:56px 24px 64px;text-align:center}
+header img.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+header h1{font-size:44px;margin-top:20px}
+header h1 em{color:var(--gold);font-style:italic}
+header p{max-width:620px;margin:0 auto;opacity:.92;font-size:19px}
+nav{margin-top:22px}
+nav a{color:var(--cream);margin:0 12px;text-decoration:none;border-bottom:1px solid rgba(243,233,210,.4)}
+main{max-width:860px;margin:0 auto;padding:48px 24px 64px}
+.shots{display:flex;gap:18px;justify-content:center;margin:-40px auto 40px;flex-wrap:wrap}
+.shots img{width:220px;border-radius:18px;box-shadow:0 12px 30px rgba(30,35,38,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0 40px}
+.card{background:#fff;border:1px solid #e8dfca;border-radius:14px;padding:20px}
+.card h3{font-size:19px;color:var(--teal)}
+.faq h3{font-size:19px;margin-top:28px;color:var(--teal)}
+.contact{background:var(--cream);border-radius:14px;padding:24px;margin-top:40px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 24px 48px}
+.doc h2{font-size:24px;margin-top:36px;color:var(--teal)}
+.doc .date{color:var(--muted)}
